@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/55d03542-3fc4-4030-acce-510eea136ad7
+
 # 1.stm32-embedded-projects
 # 🚦 STM32 Traffic Light Controller
 
